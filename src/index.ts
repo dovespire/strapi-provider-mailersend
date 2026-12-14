@@ -28,10 +28,11 @@ type TSettings = {
 };
 
 type TError = {
-  body: {
-    message: string;
+  body?: {
+    message?: string;
   };
-  statusCode: number;
+  statusCode?: number;
+  message?: string;
 };
 
 const main = {
@@ -74,8 +75,10 @@ const main = {
           const response = await mailerSend.email.send(emailParams);
           return response;
         } catch (error) {
+          // API errors carry the response body; network errors are thrown as-is
           const err = error as TError;
-          throw new Error('Mailersend error: ' + err.body.message);
+          const message = err?.body?.message ?? err?.message ?? String(error);
+          throw new Error('Mailersend error: ' + message);
         }
       },
     };
