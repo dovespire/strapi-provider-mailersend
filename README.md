@@ -65,6 +65,23 @@ module.exports = ({ env }) => ({
 });
 ```
 
+### Sending
+
+```ts
+await strapi.plugin('email').service('email').send({
+  to: ['Jane Doe <jane@example.com>', 'john@example.com'], // or 'jane@example.com, john@example.com'
+  cc: 'team@example.com',
+  bcc: ['audit@example.com'],
+  replyTo: 'support@example.com',
+  subject: 'Hello',
+  html: '<p>Hello</p>',
+});
+```
+
+- `to`, `cc` and `bcc` accept one address, a comma-separated list or an array. Each address can be `email@example.com` or `Name <email@example.com>`.
+- MailerSend allows one reply-to address. If `replyTo` (or `settings.defaultReplyTo`) lists several, the first one is used. When neither is set, no reply-to is sent.
+- A sender is required: pass `from` or set `settings.defaultFrom`.
+
 ## 👍 Contribute
 
 If you want to say **Thank You** and/or support the active development of `Strapi Provider MailerSend`:
