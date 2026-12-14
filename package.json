@@ -26,23 +26,24 @@
     "build": "pack-up build",
     "watch": "pack-up watch",
     "test": "yarn lint",
-    "test:ts": "tsc --build",
+    "test:ts": "tsc -p tsconfig.json --noEmit",
     "lint": "eslint ."
   },
   "dependencies": {
-    "mailersend": "^2.3.0"
+    "mailersend": "^3.9.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.14.0",
-    "@strapi/pack-up": "^5.0.2",
+    "@strapi/pack-up": "^5.1.1",
     "@types/eslint__js": "^8.42.3",
+    "@types/node": "^22",
     "@typescript-eslint/eslint-plugin": "^8.13.0",
     "@typescript-eslint/parser": "^8.13.0",
     "eslint": "^9.14.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
     "prettier": "^3.3.3",
-    "typescript": "^5.6.3",
+    "typescript": "^5.9.3",
     "typescript-eslint": "^8.13.0"
   },
   "name": "strapi-provider-mailersend",
@@ -68,5 +69,9 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
   }
 }
