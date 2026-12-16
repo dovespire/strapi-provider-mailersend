@@ -1,5 +1,5 @@
 <p align="center">
-     <img src="./docs/mailersend-provider.png" alt="Strapi provider mailersend" width="100">
+     <img src="https://raw.githubusercontent.com/dovespire/strapi-provider-mailersend/main/docs/mailersend-provider.png" alt="Strapi provider mailersend" width="100">
 </p>
 
 <h1 align="center">
@@ -86,9 +86,9 @@ await strapi.plugin('email').service('email').send({
 
 If you want to say **Thank You** and/or support the active development of `Strapi Provider MailerSend`:
 
-1. Add a [GitHub Star](https://github.com/dynolabs/strapi-provider-mailersend/stargazers) to the project.
+1. Add a [GitHub Star](https://github.com/dovespire/strapi-provider-mailersend/stargazers) to the project.
 2. Support the project by donating a [cup of coffee](https://buymeacoff.ee/dulajdeshan).
 
 ## 🧾 License
 
-This plugin is licensed under the MIT License. See the [LICENSE](./LICENSE.md) file for more information.
+This plugin is licensed under the MIT License. See the [MIT License](https://opensource.org/license/mit) for more information.
