@@ -35,3 +35,6 @@ jobs:
 
       - name: Running lint
         run: yarn test
+
+      - name: Unit tests
+        run: yarn test:unit

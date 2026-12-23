@@ -96,3 +96,5 @@ If you want to say **Thank You** and/or support the active development of `Strap
 ## 🧾 License
 
 This plugin is licensed under the MIT License. See the [MIT License](https://opensource.org/license/mit) for more information.
+
+This provider is not affiliated with, endorsed by or sponsored by Strapi Solutions SAS or MailerSend. Strapi is a trademark of Strapi Solutions SAS. MailerSend is a trademark of its owner and is named only to say which service the provider sends email through.
