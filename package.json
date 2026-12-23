@@ -27,7 +27,9 @@
     "watch": "pack-up watch",
     "test": "yarn lint",
     "test:ts": "tsc -p tsconfig.json --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test:unit": "vitest run",
+    "test:unit:watch": "vitest"
   },
   "dependencies": {
     "mailersend": "^3.9.0"
@@ -44,7 +46,8 @@
     "eslint-plugin-prettier": "^5.2.1",
     "prettier": "^3.3.3",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.13.0"
+    "typescript-eslint": "^8.13.0",
+    "vitest": "^3.2.7"
   },
   "name": "strapi-provider-mailersend",
   "description": "MailerSend provider for strapi email plugin",
