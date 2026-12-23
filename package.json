@@ -50,7 +50,7 @@
   "description": "MailerSend provider for strapi email plugin",
   "source": "./src/index.ts",
   "types": "./dist/index.d.ts",
-  "homepage": "https://github.com/dovespire/strapi-provider-mailersend",
+  "homepage": "https://dovespire.com/products/mailersend-provider",
   "readme": "https://github.com/dovespire/strapi-provider-mailersend#readme",
   "bugs": {
     "url": "https://github.com/dovespire/strapi-provider-mailersend/issues",
