@@ -15,6 +15,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://dovespire.com/products/mailersend-provider">Website</a> · <a href="https://dovespire.com/docs/mailersend-provider">Documentation</a>
+</p>
+
 The Strapi Provider MailerSend Plugin is a custom provider plugin for Strapi which allows to send emails using your [mailersend](https://www.mailersend.com) with strapi email plugin.
 
 ## ⚙️ Installation
