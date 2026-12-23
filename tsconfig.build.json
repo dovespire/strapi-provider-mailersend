@@ -3,7 +3,7 @@
   "include": ["./src"],
   "exclude": ["**/*.test.ts"],
   "compilerOptions": {
-    "rootDir": ".",
+    "rootDir": "./src",
     "outDir": "./dist",
     "emitDeclarationOnly": true,
     "noEmit": false,
