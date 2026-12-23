@@ -253,6 +253,18 @@ describe('send', () => {
       );
     });
 
+    it('uses the status code when the API response has no message', async () => {
+      sendMock.mockRejectedValue({
+        statusCode: 503,
+        body: '<html>Unavailable</html>',
+        headers: {},
+      });
+      const { send } = provider.init({ apiKey: 'key' });
+      await expect(send(baseOptions)).rejects.toThrow(
+        'Mailersend error: request failed with status 503'
+      );
+    });
+
     it('stringifies other thrown values', async () => {
       sendMock.mockRejectedValue('boom');
       const { send } = provider.init({ apiKey: 'key' });

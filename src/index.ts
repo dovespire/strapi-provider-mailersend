@@ -100,7 +100,10 @@ const main = {
         } catch (error) {
           // API errors carry the response body; network errors are thrown as-is
           const err = error as TError;
-          const message = err?.body?.message ?? err?.message ?? String(error);
+          const message =
+            err?.body?.message ??
+            err?.message ??
+            (err?.statusCode ? `request failed with status ${err.statusCode}` : String(error));
           throw new Error('Mailersend error: ' + message);
         }
       },
